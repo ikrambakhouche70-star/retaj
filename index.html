@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>هدية لريتاج 🎀</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Caveat:wght@700&family=Tajawal:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="rain" aria-hidden="true"></div>
+<main>
+<section id="lock" class="page on">
+  <div class="gift" id="gift" aria-hidden="true"><i class="lid">🎀</i><i class="box">♥</i></div>
+  <h1 dir="ltr">enter the secret word</h1>
+  <p class="sub">كلمة ما يعرفها غير حنا ♡</p>
+  <input id="pass" dir="ltr" maxlength="12" autocomplete="off" aria-label="كلمة السر" placeholder="• • • • •">
+  <p class="hint">تلميح: واحد قصير شوية، بصح الثقة تاعو طويلة 😂</p>
+  <p class="msg" id="err" role="alert"></p>
+  <button class="pill" id="unlock">افتحي الهدية ♡</button>
+</section>
+
+<section id="hello" class="page">
+  <div class="float">🌷🎀🌷</div>
+  <h1 class="big" dir="ltr"><small>Hello</small> Retaj!</h1>
+  <p>مرحبا بالشيخة تاع الدار 👑<br>هاد الموقع الصغير تخدم غير على جالك. ممكن ما نقولهاش بزاف، بصح راكي أحلى حاجة في الدار (كي تكوني راقدة 😂).</p>
+  <p class="sub">تحبي تحلي الهدية تاعك؟</p>
+  <button class="pill" data-go="menu">إيه، بالزربة!</button>
+  <button class="pill" id="no">لالا</button>
+</section>
+
+<section id="menu" class="page">
+  <h2 dir="ltr">pick a gift</h2>
+  <p class="sub">خيري وحدة وحليها ↓</p>
+  <div class="grid">
+    <button data-go="memories"><b>🧸</b>ذكرياتنا<small dir="ltr">Our Memories</small></button>
+    <button data-go="photos"><b>📷</b>تصاورنا<small dir="ltr">Our Photos</small></button>
+    <button data-go="letters"><b>💌</b>رسائل سرية<small dir="ltr">Secret Letters</small></button>
+    <button data-go="fun"><b>🤭</b>مفاجآت تضحك<small dir="ltr">Funny Surprises</small></button>
+    <button data-go="final" class="wide"><b>🎁</b>الهدية الأخيرة<small dir="ltr">Final Gift</small></button>
+  </div>
+</section>
+
+<section id="memories" class="page">
+  <h2 dir="ltr">our memories</h2>
+  <p class="sub">اضغطي على كل بطاقة باش تقلبيها</p>
+  <div class="strip" id="mems"></div>
+  <button class="pill" data-go="menu">ارجعي</button>
+</section>
+
+<section id="photos" class="page">
+  <h2 dir="ltr">captured moments</h2>
+  <div class="gallery">
+    <figure><span>💗 always</span><img src="assets/photo1.jpg" alt="صورة سيلفي"><figcaption>20 جوان 2026، البوز كان إجباري 💋</figcaption></figure>
+    <figure><span>🌸 forever</span><img src="assets/photo2.jpg" alt="صورة بقلب مرسوم بالأيدي"><figcaption>قلب باليدين... حتى لو جا مقلوب 🫶</figcaption></figure>
+  </div>
+  <button class="pill" data-go="menu">ارجعي</button>
+</section>
+
+<section id="letters" class="page">
+  <h2 dir="ltr">secret letters</h2>
+  <p class="sub">حلي الظرف اللي يعجبك</p>
+  <div class="grid" id="envs"></div>
+  <div class="note" id="letter" aria-live="polite" hidden></div>
+  <button class="pill" data-go="menu">ارجعي</button>
+</section>
+
+<section id="fun" class="page">
+  <h2 dir="ltr">funny surprises</h2>
+  <div class="grid">
+    <button data-fun="0"><b>👑</b>شكون الأحسن؟</button>
+    <button data-fun="1"><b>💸</b>اطلبي دراهم</button>
+    <button data-fun="2"><b>🔮</b>توقع المستقبل</button>
+    <button data-fun="3"><b>🚫</b>ما تضغطيش هنا</button>
+  </div>
+  <p class="note" id="joke" aria-live="polite">اضغطي... على مسؤوليتك 😌</p>
+  <button class="pill run" id="run">اضغطي باش تربحي آيفون 📱</button>
+  <button class="pill" data-go="menu">ارجعي</button>
+</section>
+
+<section id="final" class="page">
+  <div class="cert">
+    <div class="float">🎀</div>
+    <h2>شهادة أحلى أخت صغيرة</h2>
+    <p>نشهد أنا، صاحب هاد الموقع، بلي</p>
+    <h1 class="big" dir="ltr">Retaj</h1>
+    <p>تحصلت على المرتبة الأولى في الزين والدلال وسرقة الشارجور، بدرجة <b>ممتاز مع تهنئة العائلة</b>.</p>
+    <p class="sub">حررت بكل حب 💗 <span id="date"></span></p>
+  </div>
+  <p class="love">ريتاج، تكبري وتبدلي، بصح تبقاي ديما الصغيرة تاعي. إذا ضاقت بيك الدنيا تفكري بلي عندك واحد في ظهرك. ربي يحفظك ويفرحك ويحققلك كل ما تتمناي. نحبك بزاف 🤍</p>
+  <button class="pill" id="hug">ابعثيلي حضن 🤗</button>
+  <button class="pill" data-go="menu">ارجعي</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
